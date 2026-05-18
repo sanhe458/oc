@@ -1,0 +1,10 @@
+RewriteEngine On
+RewriteBase /oc-exhibition/
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^character/([0-9]+)$ detail/character.php?id=$1 [L,QSA]
+RewriteRule ^world/([0-9]+)$ detail/world.php?id=$1 [L,QSA]
+RewriteRule ^plant/([0-9]+)$ detail/plant.php?id=$1 [L,QSA]
+RewriteRule ^creature/([0-9]+)$ detail/creature.php?id=$1 [L,QSA]
