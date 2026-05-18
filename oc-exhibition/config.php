@@ -9,7 +9,7 @@ define('DB_PASS', getenv('DB_PASS') ?: '');
 define('DB_CHARSET', 'utf8mb4');
 define('DB_SOCKET', '/var/run/mysqld/mysqld.sock');
 
-define('BASE_URL', '/oc-exhibition');
+define('BASE_URL', '');
 define('SITE_NAME', 'OC 原创角色展览馆');
 
 define('ADMIN_USER', 'admin');
